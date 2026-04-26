@@ -1,0 +1,33 @@
+{
+  "name": "cv-builder",
+  "version": "1.0.0",
+  "description": "Generate premium, responsive CV/portfolio websites from structured JSON data. Features glassmorphism design, dark mode, animated counters, and SEO optimization.",
+  "main": "src/cli.js",
+  "bin": {
+    "cv-builder": "src/cli.js"
+  },
+  "scripts": {
+    "build": "node src/cli.js",
+    "build:example": "node src/cli.js examples/sample-cv.json",
+    "preview": "node src/cli.js examples/sample-cv.json && start output/index.html"
+  },
+  "keywords": [
+    "cv",
+    "resume",
+    "portfolio",
+    "website",
+    "generator",
+    "html",
+    "business-analyst",
+    "consultant"
+  ],
+  "author": "Nikhil Ravi",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/cv-builder.git"
+  }
+}

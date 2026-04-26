@@ -1,0 +1,200 @@
+{
+  "name": "John Smith",
+  "initials": "JS",
+  "title": "Senior Software Engineer",
+  "subtitles": ["Full-Stack Developer", "Cloud Architect"],
+  "tagline": "Cloud-Native Architecture | Distributed Systems | Technical Leadership",
+  "contact": {
+    "email": "john.smith@example.com",
+    "phone": "+1 555 123 4567",
+    "linkedin": "linkedin.com/in/johnsmith",
+    "linkedinUrl": "https://www.linkedin.com/in/johnsmith",
+    "website": "johnsmith.dev",
+    "location": "San Francisco, CA"
+  },
+  "summary": "Results-driven Senior Software Engineer with 12+ years of experience designing and delivering scalable, cloud-native applications across fintech, e-commerce, and SaaS domains. Expert in full-stack development — from React/Next.js front-ends and Node.js/Go microservices to AWS/GCP infrastructure, CI/CD pipelines, and observability. Proven track record of leading cross-functional engineering teams, establishing architectural standards, and shipping products that serve millions of users. Passionate about developer experience, performance optimization, and building systems that scale.",
+  "impactMetrics": [
+    { "value": 12, "suffix": "+", "label": "Years of Engineering\nExperience", "icon": "clock" },
+    { "value": 20, "suffix": "+", "label": "Production Systems\nDelivered", "icon": "briefcase" },
+    { "value": 50, "suffix": "+", "label": "Engineers\nMentored", "icon": "users" },
+    { "value": 10, "suffix": "M+", "label": "Users\nServed", "icon": "globe" },
+    { "value": 99.9, "suffix": "%", "label": "Uptime\nAchieved", "icon": "check" }
+  ],
+  "badges": [
+    "Cloud Architecture",
+    "Distributed Systems",
+    "Microservices",
+    "React & Next.js",
+    "Node.js & Go",
+    "AWS & GCP",
+    "CI/CD & DevOps",
+    "Technical Leadership"
+  ],
+  "projects": [
+    {
+      "client": "Global Fintech Startup",
+      "title": "Real-Time Payment Processing Platform",
+      "challenge": "Legacy monolith unable to handle growing transaction volumes and regulatory requirements across multiple markets.",
+      "approach": "Designed event-driven microservices architecture using Kafka and Go, with automated compliance checks and multi-region deployment on AWS.",
+      "outcome": "10x throughput improvement · 99.99% uptime",
+      "fullWidth": false
+    },
+    {
+      "client": "E-Commerce Scale-Up",
+      "title": "Headless Commerce Platform Migration",
+      "challenge": "Outdated monolithic storefront causing slow page loads and poor developer velocity for a rapidly scaling marketplace.",
+      "approach": "Led migration to a headless architecture with Next.js, GraphQL API layer, and edge caching via CloudFront.",
+      "outcome": "60% faster page loads · 3x deployment frequency",
+      "fullWidth": false
+    },
+    {
+      "client": "Healthcare SaaS Provider",
+      "title": "Patient Data Platform & HIPAA Compliance",
+      "challenge": "Fragmented patient data across multiple systems with no unified analytics and growing compliance risk.",
+      "approach": "Built a centralized data platform with end-to-end encryption, RBAC, audit logging, and real-time analytics dashboards.",
+      "outcome": "100% HIPAA compliance · 40% faster reporting",
+      "fullWidth": false
+    },
+    {
+      "client": "Media & Entertainment Company",
+      "title": "Content Delivery & Streaming Infrastructure",
+      "challenge": "Streaming infrastructure struggling with peak concurrent user loads during live events.",
+      "approach": "Redesigned CDN strategy with adaptive bitrate streaming, auto-scaling compute clusters, and predictive load balancing.",
+      "outcome": "500K concurrent users supported · 45% cost reduction",
+      "fullWidth": false
+    },
+    {
+      "client": "Enterprise Banking Group",
+      "title": "API Gateway & Developer Portal",
+      "challenge": "Hundreds of internal APIs with no standardization, poor documentation, and inconsistent authentication patterns.",
+      "approach": "Implemented a centralized API gateway with Kong, automated OpenAPI spec generation, and a self-service developer portal.",
+      "outcome": "200+ APIs standardized · 70% faster partner onboarding",
+      "fullWidth": true
+    }
+  ],
+  "experience": [
+    {
+      "company": "Acme Cloud Technologies",
+      "companyDescription": "Cloud Infrastructure & Platform Engineering | San Francisco, CA",
+      "period": "2018 – Present",
+      "roles": [
+        {
+          "title": "Senior Software Engineer",
+          "subtitle": "Platform Team",
+          "location": "San Francisco, CA",
+          "period": "2021 – Present",
+          "bullets": [
+            "Architecting cloud-native platform serving <strong>10M+ monthly active users</strong> across 12 microservices on AWS EKS, driving 99.99% uptime and sub-100ms p95 latency.",
+            "Leading a team of <strong>8 engineers</strong> — conducting architecture reviews, establishing coding standards, and mentoring junior developers through structured 1:1 programs.",
+            "Designed and implemented a real-time event processing pipeline using <strong>Apache Kafka and Go</strong>, handling 50K events/second with exactly-once delivery guarantees.",
+            "Established CI/CD best practices with GitHub Actions, Terraform, and ArgoCD — reducing deployment lead time from <strong>2 weeks to 30 minutes</strong>."
+          ]
+        },
+        {
+          "title": "Software Engineer",
+          "subtitle": "Backend Services",
+          "location": "San Francisco, CA",
+          "period": "2018 – 2021",
+          "bullets": [
+            "Built and maintained core <strong>Node.js/Express</strong> microservices powering user authentication, payment processing, and notification delivery for 2M+ users.",
+            "Migrated legacy PostgreSQL monolith to a distributed architecture with <strong>read replicas and connection pooling</strong>, achieving 5x query throughput improvement.",
+            "Implemented comprehensive observability stack with <strong>Datadog, PagerDuty, and custom SLO dashboards</strong>, reducing incident response time by 60%."
+          ]
+        }
+      ]
+    },
+    {
+      "company": "TechVentures Inc.",
+      "companyDescription": "Full-Stack Development Consultancy | New York, NY",
+      "period": "2014 – 2018",
+      "roles": [
+        {
+          "title": "Full-Stack Developer",
+          "subtitle": "Client Solutions",
+          "location": "New York, NY",
+          "period": "2014 – 2018",
+          "bullets": [
+            "Delivered <strong>15+ client projects</strong> across fintech, healthcare, and e-commerce — from greenfield applications to legacy system modernization.",
+            "Built responsive, accessible React front-ends with <strong>TypeScript, Redux, and React Query</strong>, achieving Lighthouse scores above 95 across all metrics.",
+            "Designed RESTful and GraphQL APIs serving mobile and web clients, with automated contract testing via <strong>Pact</strong> to ensure cross-team compatibility."
+          ]
+        }
+      ]
+    }
+  ],
+  "methodology": [
+    { "title": "Discovery", "description": "Requirements gathering, domain modelling, spike research", "icon": "search" },
+    { "title": "Design", "description": "System design, API contracts, architecture decision records", "icon": "document" },
+    { "title": "Build", "description": "TDD, pair programming, iterative development", "icon": "layers" },
+    { "title": "Review", "description": "Code review, architecture review, security audit", "icon": "users" },
+    { "title": "Ship", "description": "CI/CD pipelines, canary deployments, feature flags", "icon": "check" },
+    { "title": "Observe", "description": "Monitoring, alerting, SLO tracking, post-mortems", "icon": "chart" }
+  ],
+  "competencies": [
+    {
+      "title": "Backend Engineering",
+      "icon": "layers",
+      "items": ["Node.js · Go · Python", "REST · GraphQL · gRPC", "PostgreSQL · Redis · Kafka"]
+    },
+    {
+      "title": "Frontend Development",
+      "icon": "monitor",
+      "items": ["React · Next.js · TypeScript", "Tailwind CSS · Design Systems", "Performance & Accessibility"]
+    },
+    {
+      "title": "Cloud & DevOps",
+      "icon": "globe",
+      "items": ["AWS · GCP · Terraform", "Docker · Kubernetes · Helm", "CI/CD · GitOps · ArgoCD"]
+    },
+    {
+      "title": "Leadership & Process",
+      "icon": "users",
+      "items": ["Technical Architecture", "Agile · Scrum · Kanban", "Mentoring & Code Review"]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Master of Science",
+      "school": "Stanford University",
+      "field": "Computer Science",
+      "period": "2012 – 2014"
+    },
+    {
+      "degree": "Bachelor of Science",
+      "school": "University of Michigan",
+      "field": "Computer Engineering",
+      "period": "2008 – 2012"
+    }
+  ],
+  "certifications": [
+    "AWS Solutions Architect – Professional",
+    "Google Cloud Professional Cloud Architect",
+    "Certified Kubernetes Administrator (CKA)",
+    "HashiCorp Terraform Associate",
+    "MongoDB Certified Developer"
+  ],
+  "skills": {
+    "highlighted": [
+      "System Design",
+      "Cloud Architecture",
+      "Microservices",
+      "React & Next.js",
+      "Node.js & Go",
+      "Technical Leadership",
+      "CI/CD & DevOps"
+    ],
+    "regular": [
+      "TypeScript", "Python", "Rust", "GraphQL", "gRPC",
+      "PostgreSQL", "MongoDB", "Redis", "Elasticsearch",
+      "Apache Kafka", "RabbitMQ", "AWS Lambda", "DynamoDB",
+      "Docker", "Kubernetes", "Helm", "Terraform", "Pulumi",
+      "GitHub Actions", "Jenkins", "ArgoCD", "Datadog",
+      "Prometheus", "Grafana", "PagerDuty",
+      "React Testing Library", "Jest", "Cypress", "k6"
+    ]
+  },
+  "seo": {
+    "canonicalUrl": "https://yourdomain.com/",
+    "ogImage": "https://yourdomain.com/og-image.png"
+  }
+}
